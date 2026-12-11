@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Audio Profile</string>
+
+    <!-- Streams -->
+    <string name="stream_media">Media</string>
+    <string name="stream_ring">Ringtone</string>
+    <string name="stream_notification">Notifications</string>
+    <string name="stream_alarm">Alarms</string>
+    <string name="stream_system">System sounds</string>
+    <string name="stream_media_short">Media</string>
+    <string name="stream_ring_short">Ring</string>
+    <string name="stream_notification_short">Notif.</string>
+    <string name="stream_alarm_short">Alarm</string>
+    <string name="stream_system_short">System</string>
+
+    <!-- Icons (spoken by screen readers) -->
+    <string name="icon_loud">Loud</string>
+    <string name="icon_quiet">Quiet</string>
+    <string name="icon_silent">Silent</string>
+    <string name="icon_vibrate">Vibrate</string>
+    <string name="icon_home">Home</string>
+    <string name="icon_work">Work</string>
+    <string name="icon_car">Car</string>
+    <string name="icon_music">Music</string>
+    <string name="icon_headphones">Headphones</string>
+    <string name="icon_meeting">Meeting</string>
+    <string name="icon_bedtime">Bedtime</string>
+    <string name="icon_notifications">Notifications</string>
+
+    <!-- Default profiles -->
+    <string name="profile_fallback_name">Profile %1$d</string>
+    <string name="default_profile_1">Silent</string>
+    <string name="default_profile_2">Vibrate</string>
+    <string name="default_profile_3">Quiet</string>
+    <string name="default_profile_4">Loud</string>
+
+    <!-- Status -->
+    <string name="status_held">Held until %1$s</string>
+    <string name="status_held_then">Held until %1$s, then %2$s</string>
+    <string name="status_auto_off">Automatic switching is off</string>
+    <string name="status_wifi_disconnected">Not connected to Wi-Fi</string>
+    <string name="status_wifi_connected">Connected to Wi-Fi</string>
+    <string name="status_wifi_connected_to">Connected to %1$s</string>
+    <string name="status_wifi_connected_other">Connected to %1$s (not a selected network)</string>
+
+    <!-- Tile -->
+    <string name="tile_label">Audio profile</string>
+    <string name="tile_subtitle">Tap for next</string>
+    <string name="tile_content_description">Audio profile: %1$s. Tap for the next profile.</string>
+    <string name="tile_held_title">Profile on hold</string>
+    <string name="tile_held_message">%1$s is held until %2$s, so the profile can\'t change. Release the hold?</string>
+
+    <!-- Notification -->
+    <string name="channel_monitor">Wi-Fi monitoring</string>
+    <string name="channel_monitor_description">Shown while the app watches Wi-Fi to switch audio profiles</string>
+    <string name="notification_title">Audio profile: %1$s</string>
+
+    <!-- Common actions -->
+    <string name="action_next_profile">Next profile</string>
+    <string name="action_release_hold">Release hold</string>
+    <string name="action_keep_hold">Keep hold</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_add">Add</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_switch">Switch</string>
+
+    <!-- Main screen -->
+    <string name="current_profile_label">Current profile</string>
+    <string name="action_hold">Hold profile</string>
+    <string name="section_profiles">Profiles</string>
+    <string name="profiles_hint">Tap a profile to use it now. Tap the pencil to change its name, icon and volumes.</string>
+    <string name="profile_in_use">In use</string>
+    <string name="profile_summary_unchanged">Leaves all volumes unchanged</string>
+    <string name="profile_summary_item">%1$s %2$d%%</string>
+    <string name="edit_profile_description">Edit %1$s</string>
+    <string name="profile_activated">%1$s is now in use</string>
+
+    <string name="section_automation">Wi-Fi automation</string>
+    <string name="auto_switch_title">Switch automatically</string>
+    <string name="auto_switch_summary">Change profile when the phone joins or leaves Wi-Fi</string>
+    <string name="when_connected">When Wi-Fi connects</string>
+    <string name="when_disconnected">When Wi-Fi disconnects</string>
+    <string name="option_no_change">Don\'t change</string>
+    <string name="networks_title">Networks that count</string>
+    <string name="networks_any">Any Wi-Fi</string>
+    <string name="networks_selected">Selected</string>
+    <string name="networks_any_hint">Joining any of the phone\'s saved Wi-Fi networks counts as connected.</string>
+    <string name="networks_selected_hint">Only these networks count. Joining any other network counts as disconnected.</string>
+    <string name="networks_empty">No networks added yet.</string>
+    <string name="action_add_network">Add network</string>
+    <string name="add_network_title">Add network</string>
+    <string name="add_network_hint">Network name (SSID)</string>
+    <string name="add_network_prefilled">Filled in with the network you\'re connected to.</string>
+    <string name="add_network_manual">Type the network name exactly as it appears in Wi-Fi settings.</string>
+    <string name="network_added">%1$s added</string>
+    <string name="network_removed">%1$s removed</string>
+    <string name="remove_network_description">Remove %1$s</string>
+
+    <string name="section_tile">Quick Settings</string>
+    <string name="tile_card_text">Add the Audio profile tile to Quick Settings. Tap it for the next profile; touch and hold it to open this app.</string>
+    <string name="tile_card_manual">Edit your Quick Settings panel and drag in the Audio profile tile. Tap it for the next profile; touch and hold it to open this app.</string>
+    <string name="action_add_tile">Add tile</string>
+    <string name="tile_added">Tile added to Quick Settings</string>
+
+    <!-- Hold -->
+    <string name="hold_title">Hold %1$s for</string>
+    <string name="hold_until_time">Until a set time…</string>
+    <string name="hold_pick_time">Hold until</string>
+    <string name="hold_started">%1$s held until %2$s</string>
+    <string name="hold_released">Hold released</string>
+    <string name="release_switch_title">Release the hold?</string>
+    <string name="release_switch_message">%1$s is held until %2$s. Switch to %3$s and end the hold?</string>
+    <string-array name="hold_durations">
+        <item>15 minutes</item>
+        <item>30 minutes</item>
+        <item>1 hour</item>
+        <item>2 hours</item>
+        <item>4 hours</item>
+        <item>8 hours</item>
+    </string-array>
+    <integer-array name="hold_duration_minutes">
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>120</item>
+        <item>240</item>
+        <item>480</item>
+    </integer-array>
+
+    <!-- Banners and permissions -->
+    <string name="banner_dnd">Android didn\'t let the app change the ringer or notification volume. Allow Do Not Disturb access to fix this.</string>
+    <string name="banner_location">To recognise your selected networks, the app needs location access set to \"Allow all the time\". Android only shares Wi-Fi names with apps that have it.</string>
+    <string name="banner_notifications">Notifications are blocked, so you won\'t see when Wi-Fi monitoring is running.</string>
+    <string name="banner_battery">Battery optimisation may stop Wi-Fi monitoring, or keep it from starting again when the phone restarts. Allow the app to run in the background to fix this.</string>
+    <string name="banner_battery_samsung">Battery optimisation may stop Wi-Fi monitoring, or keep it from starting again when the phone restarts. To fix this, tap Settings and choose Unrestricted.</string>
+    <string name="location_rationale_title">Allow location all the time</string>
+    <string name="location_rationale_message">Android only tells apps the name of the Wi-Fi network if they have location access. To spot your selected networks while the app is closed, choose \"Allow all the time\" on the next screen. The app never records or shares your location.</string>
+    <string name="ssid_unavailable">Couldn\'t read the network name. Check that Wi-Fi and location are on, or type the name.</string>
+
+    <!-- Editor -->
+    <string name="edit_title">Edit profile</string>
+    <string name="field_name">Profile name</string>
+    <string name="section_icon">Icon</string>
+    <string name="section_volumes">Volume levels</string>
+    <string name="volumes_hint">Switch a volume off to leave it as it is when this profile is used.</string>
+    <string name="volume_unchanged">Unchanged</string>
+    <string name="volume_steps">%1$d of %2$d</string>
+    <string name="vibrate_title">Vibrate</string>
+    <string name="vibrate_summary_vibrate">On: the phone vibrates for calls and notifications</string>
+    <string name="vibrate_summary_silent">Off: the phone is silent, with no vibration</string>
+    <string name="vibrate_summary_unavailable">Only available when the ringtone is set to 0</string>
+    <string name="summary_ring_vibrate">Ring vibrate</string>
+    <string name="summary_ring_silent">Ring silent</string>
+    <string name="volume_include_description">Change %1$s volume</string>
+    <string name="action_use_current">Copy the phone\'s current volumes</string>
+    <string name="volumes_copied">Copied the phone\'s current volumes</string>
+    <string name="action_save">Save</string>
+    <string name="saved">Profile saved</string>
+    <string name="saved_applied">Profile saved and applied</string>
+    <string name="name_required">Enter a name</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_message">Your changes to this profile haven\'t been saved.</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_keep_editing">Keep editing</string>
+
+    <!-- About -->
+    <string name="action_about">About</string>
+    <string name="action_back">Back</string>
+    <string name="about_title">About</string>
+    <string name="about_tagline">Switch volume profiles by hand, from Quick Settings or when Wi-Fi changes</string>
+    <string name="about_section_app">App</string>
+    <string name="about_section_device">This device</string>
+    <string name="about_version">Version</string>
+    <string name="about_version_value">%1$s (build %2$d)</string>
+    <string name="about_build_date">Build date</string>
+    <string name="about_build_date_value">%1$s, %2$s</string>
+    <string name="about_android_version">Android version</string>
+    <string name="about_android_version_value">Android %1$s (API %2$d)</string>
+    <string name="about_android_build">Android build number</string>
+</resources>

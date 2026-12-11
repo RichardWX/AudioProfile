@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Spacing scale: ordinary gaps between elements that have no more specific name below. -->
+    <dimen name="spacing_xxsmall">2dp</dimen>
+    <dimen name="spacing_xsmall">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">12dp</dimen>
+    <dimen name="spacing_large">16dp</dimen>
+
+    <!-- Screens: padding of each screen's scrolling content. -->
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="screen_padding_top">8dp</dimen>
+    <dimen name="screen_padding_bottom">24dp</dimen>
+    <!-- Bottom padding on screens with a floating button, so the last item can scroll clear of it. -->
+    <dimen name="screen_padding_bottom_fab">96dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="dialog_padding_horizontal">24dp</dimen>
+
+    <!-- Section headings, and the hint text under them. The inset lines text up with card content. -->
+    <dimen name="section_heading_inset">4dp</dimen>
+    <dimen name="section_heading_margin_top">24dp</dimen>
+    <dimen name="section_heading_margin_bottom">8dp</dimen>
+    <dimen name="section_hint_margin_bottom">6dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_padding">16dp</dimen>
+    <!-- Top and bottom padding of a card that holds a list of rows. -->
+    <dimen name="card_list_padding_vertical">8dp</dimen>
+    <dimen name="divider_margin_vertical">20dp</dimen>
+
+    <!-- Rows -->
+    <dimen name="list_row_min_height">56dp</dimen>
+
+    <!-- Icons -->
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="icon_size_small">20dp</dimen>
+
+    <!-- Main screen: current profile card -->
+    <dimen name="current_profile_card_corner_radius">28dp</dimen>
+    <dimen name="current_profile_card_padding">20dp</dimen>
+    <dimen name="current_profile_bubble_size">64dp</dimen>
+    <dimen name="current_profile_icon_size">32dp</dimen>
+    <!-- Gap between the Wi-Fi and hold status lines. -->
+    <dimen name="status_line_spacing">6dp</dimen>
+
+    <!-- Main screen: profile cards. Each card has half the gap on its inner sides. -->
+    <dimen name="profile_card_corner_radius">20dp</dimen>
+    <dimen name="profile_card_gap">8dp</dimen>
+    <dimen name="profile_card_gap_half">4dp</dimen>
+    <dimen name="profile_bubble_size">44dp</dimen>
+
+    <!-- Profile editor: volume rows. The content inset is where the stream names start
+         (card_padding + icon_size + spacing_large), so the vibrate row lines up under them. -->
+    <dimen name="volume_row_content_inset">56dp</dimen>
+    <!-- With the slider's own track padding, this starts the track under the stream name. -->
+    <dimen name="volume_slider_inset">28dp</dimen>
+
+    <!-- About screen -->
+    <dimen name="about_app_icon_size">96dp</dimen>
+</resources>

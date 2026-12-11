@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material 3 colour scheme (seed #4355B9). Used when the device has no dynamic (wallpaper) colours. -->
+<resources>
+    <color name="ic_launcher_background">#4355B9</color>
+
+    <color name="md_primary">#4355B9</color>
+    <color name="md_onPrimary">#FFFFFF</color>
+    <color name="md_primaryContainer">#DEE0FF</color>
+    <color name="md_onPrimaryContainer">#00105C</color>
+    <color name="md_secondary">#5B5D72</color>
+    <color name="md_onSecondary">#FFFFFF</color>
+    <color name="md_secondaryContainer">#E0E1F9</color>
+    <color name="md_onSecondaryContainer">#181A2C</color>
+    <color name="md_tertiary">#77536D</color>
+    <color name="md_onTertiary">#FFFFFF</color>
+    <color name="md_tertiaryContainer">#FFD7F1</color>
+    <color name="md_onTertiaryContainer">#2D1228</color>
+    <color name="md_surface">#FBF8FF</color>
+    <color name="md_onSurface">#1B1B21</color>
+    <color name="md_surfaceVariant">#E3E1EC</color>
+    <color name="md_onSurfaceVariant">#46464F</color>
+    <color name="md_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_surfaceContainerLow">#F5F2FA</color>
+    <color name="md_surfaceContainer">#EFEDF4</color>
+    <color name="md_surfaceContainerHigh">#EAE7EF</color>
+    <color name="md_surfaceContainerHighest">#E4E1E9</color>
+    <color name="md_outline">#767680</color>
+    <color name="md_outlineVariant">#C7C5D0</color>
+</resources>
